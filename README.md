@@ -116,5 +116,3 @@ These findings are illustrative because the dataset is small and synthetic.
 
 5. Explore the dashboard using the interactive filters.
 
-
-Project Type: Business Intelligence and Data Analytics
